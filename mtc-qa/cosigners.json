@@ -1,0 +1,90 @@
+{
+    "timestamp": "2026-11-30T00:00:00Z",
+    "version": "4.0.0",
+    "operators": [
+        {
+            "name": "mtcs.dev Test CA Operator",
+            "email": [
+                "mtc-ca@mtcs.dev"
+            ]
+        },
+        {
+            "name": "mtcs.dev Test Mirror Operator",
+            "email": [
+                "mtc-mirror@mtcs.dev"
+            ]
+        },
+        {
+            "name": "TrustAsia",
+            "email": [
+                "mtc@trustasia.com"
+            ]
+        },
+        {
+            "name": "Geomys",
+            "email": [
+                "mtc@geomys.org"
+            ]
+        },
+        {
+            "name": "DigiCert, Inc.",
+            "email": [
+                "plants.labs@digicert.com"
+            ]
+        },
+        {
+            "name": "Sectigo",
+            "email": [
+                "mtcops@sectigo.com"
+            ]
+        }
+    ],
+    "issuers": [
+        {
+            "friendly_name": "Sectigo QA Test CA 1",
+            "base_id": "32473.106",
+            "state_history": [
+                {
+                    "state": "USABLE",
+                    "state_start": "2026-11-30T00:00:00Z"
+                }
+            ],
+            "operator_history": [
+                {
+                    "name": "Sectigo",
+                    "operator_start": "2026-11-30T00:00:00Z"
+                }
+            ],
+            "base_url": "https://loga.mon.mtc-qa.non-production.gcp.sectigo.net",
+            "type": "ISSUER",
+            "realm": "UNTRUSTED_VALIDATION_ONLY",
+            "max_cert_lifetime_seconds": 4060800,
+            "key_sha256": "a07a2c194d90d87cdf48e654b8b703990bc11a36af17c2074ce275fbbc1d2af8",
+            "min_log_number": 1,
+            "spec_version": "DRAFT07"
+        }
+    ],
+    "mirrors": [
+        {
+            "friendly_name": "Sectigo Private Non-Prod QA MirrorA",
+            "base_id": "6449.5.2.2.1",
+            "state_history": [
+                {
+                    "state": "USABLE",
+                    "state_start": "2026-11-30T00:00:00Z"
+                }
+            ],
+            "operator_history": [
+                {
+                    "name": "Sectigo",
+                    "operator_start": "2026-11-30T00:00:00Z"
+                }
+            ],
+            "base_url": "http://mtc-log-mirror.mtc-qa.svc.cluster.local:6963",
+            "submission_prefix": "https://mirrora.sub.mtc-qa.non-production.gcp.sectigo.net/",
+            "type": "MIRROR",
+            "realm": "UNTRUSTED_VALIDATION_ONLY",
+            "key_sha256": "80df8aca465740d14b74fde487df50f832f2bf79ab24c75a42608eb84a47ae42"
+        }
+    ]
+}
